@@ -11,3 +11,11 @@ sources:
     url: "https://ventures.yale.edu/programs/the-blavatnik-fund-for-innovation-at-yale/blavatnik-fellowship"
     extract_regex: 'Applications are (OPEN|CLOSED|open|closed)'
     open_keywords: ["OPEN", "open"]
+
+      - id: ubuntu-cert-fw13pro
+    type: page_watch
+    enabled: true
+    url: "https://ubuntu.com/certified/platforms/15849"
+    css_selector: 'tr:-soup-contains("Certified Ubuntu Release")'
+    extract_regex: '(?s)Certified Ubuntu Release.*'
+    open_keywords: ["26.04"]
